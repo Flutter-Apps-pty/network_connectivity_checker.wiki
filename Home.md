@@ -39,3 +39,5 @@ A socket is a software object that acts as an end-point establishing a bi-direct
 * On the client-side we will create a socket-connection to the server, then we listen to the socket-connection that will respond to changes for the server or we can write to that socket.
 
 The socket connection is the communication link established between 2 sockets. This connection allows data to be sent back and forth between devices over a network.
+
+https://www.youtube.com/shorts/hQCh2JtjhAk
