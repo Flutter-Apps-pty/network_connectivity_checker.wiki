@@ -36,6 +36,6 @@ final customeConnection = await NetworkConnectivityChecker.isConnected(userServe
 A socket is a software object that acts as an end-point establishing a bi-directional network communication link between a server-side and a client-side program. Sockets will allow a stable connection all the time so that messages can be send back and forth.
 
 * On the server-side  we create an IP address and bind that to a server socket server then the server will listen for connections from clients. If a client has connected we can then listen if the client sends messages to the server.
-* On the client-side we will create a socket0connection to the server, then we listen to the socket-connection that will respond to changes for the server of we can write to that socket.
+* On the client-side we will create a socket-connection to the server, then we listen to the socket-connection that will respond to changes for the server or we can write to that socket.
 
 The socket connection is the communication link established between 2 sockets. This connection allows data to be sent back and forth between devices over a network.
