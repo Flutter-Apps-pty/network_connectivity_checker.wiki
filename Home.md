@@ -16,11 +16,11 @@ The NetworkConnectivityChecker class is a Dart utility package designed to deter
 To use the NetworkConnectivityChecker, simply call its isConnected() method:
 ```
 final isConnected = await NetworkConnectivityChecker.isConnected();
-  if (isConnected .hasError) {
+  if (isConnected.hasError) {
     print(
-        'Network: ${isConnected .error!.code}: ${isConnected .error!.message}: ${isConnected .error!.details}');
+        'Network: ${isConnected.error!.code}: ${isConnected.error!.message}: ${isConnected.error!.details}');
   } else {
-    print('Network: ${isConnected .value}');
+    print('Network: ${isConnected.value}');
   }
 ```
 
