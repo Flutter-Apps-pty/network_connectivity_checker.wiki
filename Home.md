@@ -4,7 +4,7 @@
 
 The NetworkConnectivityChecker class is a Dart utility package designed to determine the internet connectivity status of a device. It achieves this by attempting to establish a socket-connection to a list of predefined servers.
 
-## ** Functionality:**
+## **Functionality:**
 
 1. Server List: The class maintains a list of server IP addresses to test against.
 2. Connection Attempts: It iterates through the list, attempting to connect to each server using a socket.
